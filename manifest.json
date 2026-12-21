@@ -16,6 +16,7 @@
   },
   "icon": "KeyRound",
   "category": "developer",
+  "main": "extensions.js",
   "contributes": {
     "apps": [
       {
